@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101619">
+    <link rel="icon" href="data:,">
+    <title>Condition Control</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="panel">
+      <header class="panel-header">
+        <div>
+          <p class="eyebrow">ENVIRONMENT</p>
+          <h1>Condition control</h1>
+          <p class="subtitle">Tune your space with simple, touch-friendly controls.</p>
+        </div>
+        <div class="ready-state" role="status">
+          <span class="ready-dot" aria-hidden="true"></span>
+          <span>Panel ready</span>
+        </div>
+      </header>
+
+      <section class="presets" aria-labelledby="presets-title">
+        <div class="section-heading">
+          <h2 id="presets-title">Quick settings</h2>
+          <span class="section-hint">Choose a starting point</span>
+        </div>
+        <div class="preset-list">
+          <button class="preset-button" type="button" data-preset="comfort" aria-pressed="true">
+            <span class="preset-icon" aria-hidden="true">◉</span>
+            <span>Comfort</span>
+          </button>
+          <button class="preset-button" type="button" data-preset="away" aria-pressed="false">
+            <span class="preset-icon" aria-hidden="true">⌂</span>
+            <span>Away</span>
+          </button>
+          <button class="preset-button" type="button" data-preset="boost" aria-pressed="false">
+            <span class="preset-icon" aria-hidden="true">↗</span>
+            <span>Fresh air</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="conditions" aria-labelledby="conditions-title">
+        <div class="section-heading">
+          <h2 id="conditions-title">Conditions</h2>
+          <span class="section-hint">Adjust each level</span>
+        </div>
+
+        <div class="control-grid">
+          <label class="control-card" for="temperature">
+            <span class="control-topline">
+              <span class="control-name"><span aria-hidden="true">◌</span> Temperature</span>
+              <output class="control-value" id="temperature-value" for="temperature">22°C</output>
+            </span>
+            <input id="temperature" name="temperature" type="range" min="16" max="30" value="22">
+            <span class="range-ends"><span>16°</span><span>30°</span></span>
+          </label>
+
+          <label class="control-card" for="humidity">
+            <span class="control-topline">
+              <span class="control-name"><span aria-hidden="true">◡</span> Humidity</span>
+              <output class="control-value" id="humidity-value" for="humidity">45%</output>
+            </span>
+            <input id="humidity" name="humidity" type="range" min="20" max="80" value="45">
+            <span class="range-ends"><span>20%</span><span>80%</span></span>
+          </label>
+
+          <label class="control-card" for="airflow">
+            <span class="control-topline">
+              <span class="control-name"><span aria-hidden="true">≋</span> Airflow</span>
+              <output class="control-value" id="airflow-value" for="airflow">35%</output>
+            </span>
+            <input id="airflow" name="airflow" type="range" min="0" max="100" value="35">
+            <span class="range-ends"><span>Quiet</span><span>High</span></span>
+          </label>
+
+          <label class="control-card" for="lighting">
+            <span class="control-topline">
+              <span class="control-name"><span aria-hidden="true">☼</span> Lighting</span>
+              <output class="control-value" id="lighting-value" for="lighting">65%</output>
+            </span>
+            <input id="lighting" name="lighting" type="range" min="0" max="100" value="65">
+            <span class="range-ends"><span>Dim</span><span>Bright</span></span>
+          </label>
+        </div>
+      </section>
+
+      <footer class="panel-footer">
+        <label class="power-control">
+          <input id="panel-active" type="checkbox" checked>
+          <span class="switch" aria-hidden="true"></span>
+          <span class="power-copy">
+            <strong>Controls active</strong>
+            <span id="active-description">Settings can be adjusted</span>
+          </span>
+        </label>
+        <button id="reset-button" class="reset-button" type="button">Reset settings</button>
+      </footer>
+      <p class="notice">Local preview only — this panel does not connect to or control physical equipment.</p>
+      <p id="announcement" class="visually-hidden" aria-live="polite"></p>
+    </main>
+  </body>
+</html>
