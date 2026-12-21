@@ -261,6 +261,12 @@ input[type="range"]::-moz-range-thumb {
   border-top: 1px solid #2a3639;
 }
 
+.footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .power-control {
   display: flex;
   align-items: center;
@@ -327,7 +333,8 @@ input[type="range"]:focus-visible {
   font-size: 0.78rem;
 }
 
-.reset-button {
+.reset-button,
+.install-button {
   min-height: 48px;
   padding: 0 16px;
   border: 1px solid var(--line);
@@ -338,8 +345,15 @@ input[type="range"]:focus-visible {
   font-weight: 620;
 }
 
-.reset-button:hover {
+.reset-button:hover,
+.install-button:hover {
   background: var(--surface-raised);
+}
+
+.install-button {
+  border-color: #55bb9d;
+  background: #203a33;
+  color: #c6f7e7;
 }
 
 .notice {
@@ -406,6 +420,14 @@ input[type="range"]:focus-visible {
   .panel-footer {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .footer-actions {
+    width: 100%;
+  }
+
+  .footer-actions button {
+    flex: 1;
   }
 }
 
