@@ -1,0 +1,19 @@
+{
+  "name": "Condition Control",
+  "short_name": "Conditions",
+  "description": "Touch-friendly condition control panel",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101619",
+  "theme_color": "#101619",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
